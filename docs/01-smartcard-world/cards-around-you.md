@@ -1,4 +1,5 @@
 ---
+description: "マイナンバーカード、クレジットカード（EMV）、SIMのICチップに入っているアプリケーションと、鍵の使い方を解説します。FeliCaとISO/IEC 14443のカードの違いもまとめます。"
 sidebar_position: 3
 ---
 

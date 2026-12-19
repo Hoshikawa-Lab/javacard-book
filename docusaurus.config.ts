@@ -42,6 +42,10 @@ const config: Config = {
           showLastUpdateTime: true,
         },
         blog: false,
+        sitemap: {
+          // サイト内検索の結果ページは、検索エンジンに載せる必要がないため外す
+          ignorePatterns: ['/javacard-book/search'],
+        },
         theme: {
           customCss: [
             './node_modules/@fontsource-variable/noto-sans-jp/index.css',
@@ -65,6 +69,8 @@ const config: Config = {
   ],
 
   themeConfig: {
+    // SNSでリンクを共有したときに表示される画像（1200×630）
+    image: 'img/social-card.png',
     colorMode: {
       respectPrefersColorScheme: true,
     },

@@ -1,4 +1,5 @@
 ---
+description: "スマートカードとやりとりするAPDUの構造を解説します。CLA・INS・P1・P2・Lc・Leの意味、4つのケース、ステータスワード、SELECTコマンドの読み方を扱います。"
 sidebar_position: 1
 ---
 

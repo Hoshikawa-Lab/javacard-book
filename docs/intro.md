@@ -1,4 +1,5 @@
 ---
+description: "スマートカードとJava Cardを、日本語で手を動かしながら学ぶ入門ドキュメントです。サイトの方針と、実カードを扱うときにやってはいけないことをまとめています。"
 sidebar_position: 1
 slug: /intro
 ---
