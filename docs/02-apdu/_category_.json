@@ -1,0 +1,5 @@
+{
+  "label": "2. APDUで話しかける",
+  "position": 3,
+  "link": {"type": "generated-index", "description": "PCからカードにコマンドを送り、応答を読む"}
+}

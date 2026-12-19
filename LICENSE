@@ -1,0 +1,11 @@
+このリポジトリのライセンス
+
+1. 本文・図（docs/ 以下の文章、static/img/ 以下の画像など）
+   Copyright (c) 2026 Lejora. All Rights Reserved.
+   著作権法で認められた引用の範囲を超える複製・転載・改変・再配布を禁じます。
+
+2. サンプルコード（samples/ 以下、および本文中のコードブロック）
+   MIT License。全文は LICENSE-CODE を参照してください。
+
+3. サイトの構成ファイル（docusaurus.config.ts、src/ など）
+   MIT License。全文は LICENSE-CODE を参照してください。
