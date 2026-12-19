@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" fill="#1a1a1a">
+  <rect x="0" y="0" width="900" height="290" rx="12" fill="#ffffff"/>
+
+  <!-- 磁気カード（裏面） -->
+  <g transform="translate(30,30)">
+    <rect x="0" y="0" width="240" height="151" rx="12" fill="#f3efe6" stroke="#a99f8a" stroke-width="1.5"/>
+    <rect x="0" y="20" width="240" height="34" fill="#2b2b2b"/>
+    <rect x="16" y="74" width="140" height="26" fill="#ffffff" stroke="#c9c2b3"/>
+    <text x="22" y="92" font-size="11" fill="#b5ad9c">ご署名</text>
+    <rect x="16" y="114" width="208" height="6" rx="3" fill="#ddd5c4"/>
+    <rect x="16" y="126" width="160" height="6" rx="3" fill="#ddd5c4"/>
+    <text x="120" y="190" font-size="18" font-weight="bold" text-anchor="middle">磁気カード</text>
+    <text x="120" y="215" font-size="13" text-anchor="middle" fill="#555">ポイントカード、診察券など</text>
+  </g>
+
+  <!-- メモリカード（非接触のカードキー） -->
+  <g transform="translate(330,30)">
+    <rect x="0" y="0" width="240" height="151" rx="12" fill="#2f4058" stroke="#1f2b3b" stroke-width="1.5"/>
+    <text x="20" y="40" font-size="20" font-weight="bold" fill="#e8d7a5" letter-spacing="3">HOTEL</text>
+    <text x="20" y="60" font-size="11" fill="#b8c4d6">CARD KEY</text>
+    <g fill="none" stroke="#e8d7a5" stroke-width="2.5" stroke-linecap="round">
+      <path d="M186,96 a8,8 0 0 1 0,16"/>
+      <path d="M194,88 a16,16 0 0 1 0,32"/>
+      <path d="M202,80 a24,24 0 0 1 0,48"/>
+    </g>
+    <text x="20" y="132" font-size="12" fill="#b8c4d6">ROOM 1203</text>
+    <text x="120" y="190" font-size="18" font-weight="bold" text-anchor="middle">メモリカード</text>
+    <text x="120" y="215" font-size="13" text-anchor="middle" fill="#555">ホテルのカードキー、入館証など</text>
+  </g>
+
+  <!-- スマートカード（ICキャッシュカード風） -->
+  <g transform="translate(630,30)">
+    <rect x="0" y="0" width="240" height="151" rx="12" fill="#3d7bc4" stroke="#2a5c99" stroke-width="1.5"/>
+    <text x="20" y="34" font-size="15" font-weight="bold" fill="#ffffff">BANK CARD</text>
+    <g transform="translate(26,54)">
+      <rect x="0" y="0" width="46" height="38" rx="6" fill="#e6c35c" stroke="#a8861f" stroke-width="1.2"/>
+      <line x1="23" y1="0" x2="23" y2="38" stroke="#a8861f"/>
+      <line x1="0" y1="13" x2="46" y2="13" stroke="#a8861f"/>
+      <line x1="0" y1="25" x2="46" y2="25" stroke="#a8861f"/>
+    </g>
+    <text x="20" y="122" font-size="15" fill="#ffffff" font-family="Consolas,Menlo,monospace" letter-spacing="1">1234 5678 9012 3456</text>
+    <text x="20" y="140" font-size="10" fill="#d6e4f5">TARO YAMADA</text>
+    <text x="120" y="190" font-size="18" font-weight="bold" text-anchor="middle">スマートカード</text>
+    <text x="120" y="215" font-size="13" text-anchor="middle" fill="#555">ICキャッシュカード、クレジットカード、</text>
+    <text x="120" y="234" font-size="13" text-anchor="middle" fill="#555">マイナンバーカード、SIMなど</text>
+  </g>
+</svg>

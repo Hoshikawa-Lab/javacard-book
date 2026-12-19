@@ -35,7 +35,10 @@ const config: Config = {
         },
         blog: false,
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: [
+            './node_modules/@fontsource-variable/noto-sans-jp/index.css',
+            './src/css/custom.css',
+          ],
         },
       } satisfies Preset.Options,
     ],
@@ -62,6 +65,7 @@ const config: Config = {
       logo: {
         alt: 'Java Card実践入門',
         src: 'img/logo.svg',
+        srcDark: 'img/logo-dark.svg',
       },
       items: [
         {

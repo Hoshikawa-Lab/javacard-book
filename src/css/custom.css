@@ -1,30 +1,149 @@
 /**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
+ * サイト全体のスタイル。Docusaurus 標準の Infima の変数を上書きする。
+ *
+ * 配色: ICカードの台紙を思わせる紺と、接点の金。
+ *   ライトモードは紺を基本色にし、金をアクセントに使う。
+ *   ダークモードは暗い背景で読みやすい金を基本色にする。
+ * 書体: Noto Sans JP（@fontsource-variable/noto-sans-jp をビルドに同梱）
  */
 
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
+  /* 紺（基本色） */
+  --ifm-color-primary: #1f4e8c;
+  --ifm-color-primary-dark: #1c467e;
+  --ifm-color-primary-darker: #1a4277;
+  --ifm-color-primary-darkest: #163762;
+  --ifm-color-primary-light: #255da8;
+  --ifm-color-primary-lighter: #2865b6;
+  --ifm-color-primary-lightest: #3d7ed4;
+
+  /* 金（アクセント） */
+  --jc-gold: #c9a02c;
+  --jc-gold-light: #e6c35c;
+  --jc-navy-deep: #13284a;
+
+  /* 書体 */
+  --ifm-font-family-base: 'Noto Sans JP Variable', 'Noto Sans JP',
+    'Hiragino Sans', 'Yu Gothic UI', Meiryo, system-ui, sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-font-family-monospace: ui-monospace, SFMono-Regular, Menlo, Consolas,
+    'Liberation Mono', 'Noto Sans JP Variable', monospace;
+
+  /* 日本語の本文向けの文字サイズと行間 */
+  --ifm-font-size-base: 106.25%; /* 17px */
+  --ifm-line-height-base: 1.85;
+  --ifm-heading-line-height: 1.45;
+  --ifm-heading-font-weight: 700;
+  --ifm-code-font-size: 90%;
+  --ifm-paragraph-margin-bottom: 1.4rem;
+
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
+  /* 金（基本色） */
+  --ifm-color-primary: #d9b44a;
+  --ifm-color-primary-dark: #d4aa32;
+  --ifm-color-primary-darker: #cca32b;
+  --ifm-color-primary-darkest: #a88623;
+  --ifm-color-primary-light: #ddbc5c;
+  --ifm-color-primary-lighter: #dfbf65;
+  --ifm-color-primary-lightest: #e4cb80;
+
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- 本文 ---------- */
+
+.markdown {
+  letter-spacing: 0.03em;
+  line-break: strict; /* 行頭に小さい「っ」や句読点が来ないようにする */
+  overflow-wrap: anywhere; /* 長いURLやコマンドで横にはみ出さないようにする */
+}
+
+/* 見出しは字間を詰め、約物（かっこ・句読点）の余白も詰める */
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4 {
+  letter-spacing: 0.01em;
+  font-feature-settings: 'palt';
+}
+
+.markdown h2 {
+  margin-top: 3rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.markdown h3 {
+  margin-top: 2.2rem;
+}
+
+/* コードは字間を広げない */
+.markdown code,
+.markdown pre {
+  letter-spacing: normal;
+}
+
+/* 表は少し小さく、行間を詰める */
+.markdown table {
+  font-size: 0.94em;
+  line-height: 1.65;
+}
+
+/* 図は中央に置く */
+.markdown img {
+  display: block;
+  margin: 1.5rem auto;
+}
+
+/* ---------- 囲み（admonition） ---------- */
+
+/* :::tip は標準だと緑なので、紺の配色に合わせる */
+.alert--success {
+  --ifm-alert-background-color: #eef3fa;
+  --ifm-alert-background-color-highlight: rgba(31, 78, 140, 0.12);
+  --ifm-alert-foreground-color: #13284a;
+  --ifm-alert-border-color: var(--ifm-color-primary);
+}
+
+[data-theme='dark'] .alert--success {
+  --ifm-alert-background-color: #172338;
+  --ifm-alert-background-color-highlight: rgba(217, 180, 74, 0.15);
+  --ifm-alert-foreground-color: #e6eaf1;
+  --ifm-alert-border-color: var(--ifm-color-primary);
+}
+
+/* :::note（標準は背景とほぼ同じ灰色）と :::info（標準は水色）は金の配色にする */
+.alert--secondary,
+.alert--info {
+  --ifm-alert-background-color: #fbf4df;
+  --ifm-alert-background-color-highlight: rgba(201, 160, 44, 0.18);
+  --ifm-alert-foreground-color: #3d300a;
+  --ifm-alert-border-color: var(--jc-gold);
+}
+
+[data-theme='dark'] .alert--secondary,
+[data-theme='dark'] .alert--info {
+  --ifm-alert-background-color: #2a2414;
+  --ifm-alert-background-color-highlight: rgba(217, 180, 74, 0.2);
+  --ifm-alert-foreground-color: #f1ead4;
+  --ifm-alert-border-color: var(--jc-gold-light);
+}
+
+/* ---------- ナビゲーションとフッター ---------- */
+
+/* ナビゲーションバーの下に接点の金を細く引く */
+.navbar {
+  border-bottom: 3px solid var(--jc-gold);
+}
+
+.footer--dark {
+  --ifm-footer-background-color: var(--jc-navy-deep);
+  --ifm-footer-link-hover-color: var(--jc-gold-light);
+}
+
+[data-theme='dark'] .footer--dark {
+  --ifm-footer-background-color: #0d1a30;
 }
