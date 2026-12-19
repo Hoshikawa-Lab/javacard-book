@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 400" font-family="'Noto Sans JP Variable','Noto Sans JP',sans-serif">
+  <defs>
+    <linearGradient id="cvcChip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1d98a"/>
+      <stop offset="0.55" stop-color="#d9b44a"/>
+      <stop offset="1" stop-color="#b8902a"/>
+    </linearGradient>
+
+    <!-- カード（100 × 63、原点は左上） -->
+    <g id="cvcCard">
+      <rect x="0" y="0" width="100" height="63" rx="5" fill="#152a4b"/>
+      <rect x="0.5" y="0.5" width="99" height="62" rx="4.5" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="7.5" y="13" font-size="6.5" font-weight="500" fill="#ffffff" letter-spacing="0.4">Java Card</text>
+      <rect x="9.5" y="23" width="14" height="10.8" rx="2" fill="url(#cvcChip)" stroke="#9c7a22" stroke-width="0.5"/>
+      <path d="M9.5 26.6h4.2M9.5 30.2h4.2M19.3 26.6h4.2M19.3 30.2h4.2M13.7 23v10.8M19.3 23v10.8" stroke="#9c7a22" stroke-width="0.5" fill="none"/>
+      <g fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.9" stroke-linecap="round">
+        <path d="M27.5 25.8a3 3 0 0 1 0 5.2"/>
+        <path d="M29.8 23.8a6 6 0 0 1 0 9.2"/>
+      </g>
+    </g>
+
+    <!-- 端末（120 × 170、原点は左上）。輪郭だけにして、カードを目立たせる -->
+    <g id="cvcTerminal">
+      <rect x="0.75" y="0.75" width="118.5" height="168.5" rx="16" fill="#f4f6f9" stroke="#c3cad5" stroke-width="1.5"/>
+    </g>
+  </defs>
+
+  <rect width="790" height="400" fill="#ffffff"/>
+
+  <!-- ========== 接触型 ========== -->
+  <text x="195" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#13284a">接触型</text>
+
+  <use href="#cvcTerminal" x="135" y="58"/>
+  <text x="195" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#8a94a3">リーダー</text>
+  <!-- 差し込み口 -->
+  <rect x="157" y="214" width="76" height="5" rx="2.5" fill="#8a94a3"/>
+
+  <!-- 縦向きのカード（接点のある側から差し込む） -->
+  <g transform="translate(195,300) rotate(90) translate(-50,-31.5)">
+    <use href="#cvcCard"/>
+  </g>
+
+  <!-- 差し込む向き -->
+  <g stroke="#c9a02c" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M140 338V262"/>
+    <path d="M131 273 140 262 149 273"/>
+  </g>
+  <text x="128" y="306" text-anchor="end" font-size="15" font-weight="700" fill="#9c7a22">差し込む</text>
+
+  <!-- 接点 -->
+  <path d="M207 271H246" stroke="#13284a" stroke-width="1.2"/>
+  <circle cx="207" cy="271" r="2.5" fill="#13284a"/>
+  <text x="251" y="276" font-size="14" fill="#13284a">接点</text>
+
+  <!-- 区切り -->
+  <line x1="395" y1="24" x2="395" y2="376" stroke="#d8dee8" stroke-width="1.5"/>
+
+  <!-- ========== 非接触型 ========== -->
+  <text x="595" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#13284a">非接触型</text>
+
+  <use href="#cvcTerminal" x="535" y="200"/>
+  <!-- 画面の非接触マーク -->
+  <g fill="none" stroke="#b3bcc9" stroke-width="3" stroke-linecap="round" transform="translate(0,52)">
+    <path d="M585 209a7 7 0 0 1 0 12"/>
+    <path d="M592 203a15 15 0 0 1 0 24"/>
+    <path d="M599 197a23 23 0 0 1 0 36"/>
+  </g>
+
+  <text x="595" y="338" text-anchor="middle" font-size="15" font-weight="700" fill="#8a94a3">リーダー</text>
+
+  <!-- 磁界 -->
+  <g fill="none" stroke="#c9a02c" stroke-width="2" stroke-linecap="round" transform="translate(0,22)">
+    <path d="M555 166Q595 152 635 166"/>
+    <path d="M540 150Q595 131 650 150" opacity="0.7"/>
+    <path d="M527 134Q595 110 663 134" opacity="0.45"/>
+  </g>
+  <text x="672" y="176" font-size="14" fill="#9c7a22">磁界</text>
+
+  <!-- かざしたカード -->
+  <g transform="translate(595,100) rotate(-6) translate(-60,-37.8) scale(1.2)">
+    <use href="#cvcCard"/>
+  </g>
+
+  <!-- かざす向き -->
+  <g stroke="#c9a02c" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M505 84V134"/>
+    <path d="M496 123 505 134 514 123"/>
+  </g>
+  <text x="495" y="114" text-anchor="end" font-size="15" font-weight="700" fill="#9c7a22">かざす</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="'Noto Sans JP Variable','Noto Sans JP',sans-serif">
+  <rect width="640" height="300" fill="#ffffff"/>
+
+  <!-- 接点の拡大図 -->
+  <g transform="translate(220,40)">
+    <rect x="0" y="0" width="200" height="220" rx="28" fill="#d9b44a" stroke="#9c7a22" stroke-width="2"/>
+    <!-- 区切り線（左右の列と、各列4つ） -->
+    <g stroke="#9c7a22" stroke-width="3" fill="none">
+      <path d="M0 55h70M0 110h70M0 165h70"/>
+      <path d="M130 55h70M130 110h70M130 165h70"/>
+      <path d="M70 0v220M130 0v220"/>
+    </g>
+    <!-- 番号 -->
+    <g font-size="15" font-weight="700" fill="#5e4810" text-anchor="middle">
+      <text x="35" y="33">C1</text>
+      <text x="35" y="88">C2</text>
+      <text x="35" y="143">C3</text>
+      <text x="35" y="198">C4</text>
+      <text x="165" y="33">C5</text>
+      <text x="165" y="88">C6</text>
+      <text x="165" y="143">C7</text>
+      <text x="165" y="198">C8</text>
+    </g>
+  </g>
+
+  <!-- 左の列の役割 -->
+  <g font-size="15" fill="#13284a" text-anchor="end">
+    <text x="196" y="73"><tspan font-weight="700">VCC</tspan>　電源</text>
+    <text x="196" y="128"><tspan font-weight="700">RST</tspan>　リセット</text>
+    <text x="196" y="183"><tspan font-weight="700">CLK</tspan>　クロック</text>
+    <text x="196" y="238" fill="#8a94a3">予備</text>
+  </g>
+  <g stroke="#13284a" stroke-width="1" opacity="0.5">
+    <path d="M200 68h30M200 123h30M200 178h30M200 233h30"/>
+  </g>
+
+  <!-- 右の列の役割 -->
+  <g font-size="15" fill="#13284a">
+    <text x="444" y="73"><tspan font-weight="700">GND</tspan>　グラウンド</text>
+    <text x="444" y="128" fill="#8a94a3">予備</text>
+    <text x="444" y="183"><tspan font-weight="700">I/O</tspan>　データ</text>
+    <text x="444" y="238" fill="#8a94a3">予備</text>
+  </g>
+  <g stroke="#13284a" stroke-width="1" opacity="0.5">
+    <path d="M410 68h30M410 123h30M410 178h30M410 233h30"/>
+  </g>
+</svg>
