@@ -24,6 +24,14 @@ const config: Config = {
     locales: ['ja'],
   },
 
+  markdown: {
+    // 脚注の見出しと戻るリンクを日本語にする
+    remarkRehypeOptions: {
+      footnoteLabel: '注',
+      footnoteBackLabel: '本文に戻る',
+    },
+  },
+
   presets: [
     [
       'classic',

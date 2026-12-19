@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 310" font-family="'Noto Sans JP Variable','Noto Sans JP',sans-serif">
+  <rect width="810" height="310" fill="#ffffff"/>
+
+  <!-- ========== コマンドAPDU ========== -->
+  <text x="20" y="92" font-size="17" font-weight="700" fill="#13284a">コマンド</text>
+
+  <!-- ヘッダー -->
+  <g font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <rect x="130" y="60" width="70" height="50" rx="6" fill="#1f4e8c"/>
+    <text x="165" y="91">CLA</text>
+    <rect x="204" y="60" width="70" height="50" rx="6" fill="#1f4e8c"/>
+    <text x="239" y="91">INS</text>
+    <rect x="278" y="60" width="70" height="50" rx="6" fill="#1f4e8c"/>
+    <text x="313" y="91">P1</text>
+    <rect x="352" y="60" width="70" height="50" rx="6" fill="#1f4e8c"/>
+    <text x="387" y="91">P2</text>
+  </g>
+
+  <!-- ボディ -->
+  <g font-size="17" font-weight="700" fill="#1f4e8c" text-anchor="middle">
+    <g fill="#f4f6fa" stroke="#1f4e8c" stroke-width="2" stroke-dasharray="6 4">
+      <rect x="438" y="61" width="70" height="48" rx="6"/>
+      <rect x="512" y="61" width="200" height="48" rx="6"/>
+      <rect x="716" y="61" width="70" height="48" rx="6"/>
+    </g>
+    <text x="473" y="91">Lc</text>
+    <text x="612" y="91">データ</text>
+    <text x="751" y="91">Le</text>
+  </g>
+
+  <!-- 括弧と説明 -->
+  <g fill="none" stroke="#8a94a3" stroke-width="1.5">
+    <path d="M131 120v8h290v-8"/>
+    <path d="M439 120v8h346v-8"/>
+  </g>
+  <g font-size="14" fill="#13284a" text-anchor="middle">
+    <text x="276" y="150">ヘッダー（必須）</text>
+    <text x="612" y="150">ボディ（省略可）</text>
+  </g>
+
+  <!-- ========== レスポンスAPDU ========== -->
+  <text x="20" y="232" font-size="17" font-weight="700" fill="#13284a">レスポンス</text>
+
+  <g font-size="17" font-weight="700" text-anchor="middle">
+    <rect x="131" y="201" width="200" height="48" rx="6" fill="#f4f6fa" stroke="#1f4e8c" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="231" y="231" fill="#1f4e8c">データ</text>
+    <rect x="346" y="200" width="70" height="50" rx="6" fill="#c9a02c"/>
+    <text x="381" y="231" fill="#13284a">SW1</text>
+    <rect x="420" y="200" width="70" height="50" rx="6" fill="#c9a02c"/>
+    <text x="455" y="231" fill="#13284a">SW2</text>
+  </g>
+
+  <g fill="none" stroke="#8a94a3" stroke-width="1.5">
+    <path d="M132 260v8h198v-8"/>
+    <path d="M347 260v8h142v-8"/>
+  </g>
+  <g font-size="14" fill="#13284a" text-anchor="middle">
+    <text x="231" y="290">応答データ（省略可）</text>
+    <text x="418" y="290">ステータスワード</text>
+  </g>
+</svg>
