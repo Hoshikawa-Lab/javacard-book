@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" font-family="'Noto Sans JP Variable','Noto Sans JP',sans-serif">
+  <rect width="900" height="290" fill="#ffffff"/>
+
+  <!-- マイナンバーカード -->
+  <g transform="translate(20,20)">
+    <rect x="0" y="0" width="270" height="250" rx="16" fill="#f4f6fa" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="135" y="34" dy="1" text-anchor="middle" font-size="20" font-weight="700" fill="#13284a">マイナンバーカード</text>
+    <g font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">
+      <rect x="20" y="56" width="230" height="38" rx="8" fill="#1f4e8c"/>
+      <text x="135" y="80" dy="1">公的個人認証AP</text>
+      <rect x="20" y="102" width="230" height="38" rx="8" fill="#1f4e8c"/>
+      <text x="135" y="126" dy="1">券面AP</text>
+      <rect x="20" y="148" width="230" height="38" rx="8" fill="#1f4e8c"/>
+      <text x="135" y="172" dy="1">券面事項入力補助AP</text>
+      <rect x="20" y="194" width="230" height="38" rx="8" fill="#1f4e8c"/>
+      <text x="135" y="218" dy="1">住基AP</text>
+    </g>
+  </g>
+
+  <!-- クレジットカード -->
+  <g transform="translate(315,20)">
+    <rect x="0" y="0" width="270" height="250" rx="16" fill="#f4f6fa" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="135" y="34" dy="1" text-anchor="middle" font-size="20" font-weight="700" fill="#13284a">クレジットカード</text>
+    <g font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">
+      <rect x="20" y="56" width="230" height="38" rx="8" fill="#1f4e8c"/>
+      <text x="135" y="80" dy="1">決済アプリケーション</text>
+    </g>
+  </g>
+
+  <!-- SIM -->
+  <g transform="translate(610,20)">
+    <rect x="0" y="0" width="270" height="250" rx="16" fill="#f4f6fa" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="135" y="34" dy="1" text-anchor="middle" font-size="20" font-weight="700" fill="#13284a">SIM</text>
+    <g font-size="17" font-weight="500" fill="#ffffff" text-anchor="middle">
+      <rect x="20" y="56" width="230" height="38" rx="8" fill="#1f4e8c"/>
+      <text x="135" y="80" dy="1">USIM</text>
+      <rect x="20" y="102" width="230" height="38" rx="8" fill="#1f4e8c"/>
+      <text x="135" y="126" dy="1">通信会社のアプレット</text>
+    </g>
+  </g>
+</svg>
