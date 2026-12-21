@@ -1,4 +1,5 @@
 ---
+description: "Java CardのアプレットがJCREからいつ呼び出されるか、アプレット同士を分けるファイアウォール、トランザクションを解説します。"
 sidebar_position: 2
 ---
 

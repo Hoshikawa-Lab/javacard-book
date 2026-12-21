@@ -1,4 +1,5 @@
 ---
+description: "Java CardでHello Worldアプレットを書き、シミュレータで動かします。"
 sidebar_position: 1
 ---
 
