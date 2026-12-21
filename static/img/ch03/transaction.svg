@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 390" font-family="'Noto Sans JP Variable','Noto Sans JP',sans-serif" fill="#13284a">
+  <!-- 配色: 紺 #1f4e8c / 濃紺 #13284a / 金 #c9a02c（サイトのテーマと同じ）/ 電源断 #c0392b -->
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/>
+    </marker>
+  </defs>
+
+  <rect width="810" height="390" fill="#ffffff"/>
+
+  <!-- 共通の部品の位置: 箱は x=30,180,330,480（幅120）、結果は x=630（幅160） -->
+
+  <!-- ========== 1. commitまで進んだとき ========== -->
+  <rect x="10" y="10" width="790" height="115" rx="10" fill="#f4f6fa"/>
+  <text x="26" y="36" font-size="15" font-weight="700">1. commitTransactionまで進んだとき</text>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="30" y="52" width="120" height="52" rx="6" fill="#fbf4df" stroke="#c9a02c" stroke-width="2"/>
+    <rect x="180" y="52" width="120" height="52" rx="6" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="240" y="83">残高を減らす</text>
+    <rect x="330" y="52" width="120" height="52" rx="6" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="390" y="83">履歴を書く</text>
+    <rect x="480" y="52" width="120" height="52" rx="6" fill="#fbf4df" stroke="#c9a02c" stroke-width="2"/>
+    <rect x="624" y="52" width="172" height="52" rx="6" fill="#1f4e8c"/>
+    <text x="710" y="74" fill="#ffffff">両方が確定する</text>
+  </g>
+  <g font-size="11" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">
+    <text x="90" y="82">beginTransaction</text>
+    <text x="540" y="82">commitTransaction</text>
+  </g>
+  <text x="710" y="94" font-size="12" text-anchor="middle" fill="#ffffff">残高：減る　履歴：残る</text>
+  <g stroke="#1f4e8c" stroke-width="1.5" marker-end="url(#arr)">
+    <line x1="150" y1="78" x2="178" y2="78"/>
+    <line x1="300" y1="78" x2="328" y2="78"/>
+    <line x1="450" y1="78" x2="478" y2="78"/>
+    <line x1="600" y1="78" x2="622" y2="78"/>
+  </g>
+
+  <!-- ========== 2. 途中で電源が切れたとき ========== -->
+  <rect x="10" y="137" width="790" height="115" rx="10" fill="#f4f6fa"/>
+  <text x="26" y="163" font-size="15" font-weight="700">2. commitTransactionの前に電源が切れたとき</text>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="30" y="179" width="120" height="52" rx="6" fill="#fbf4df" stroke="#c9a02c" stroke-width="2"/>
+    <rect x="180" y="179" width="120" height="52" rx="6" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="240" y="210">残高を減らす</text>
+    <rect x="330" y="179" width="120" height="52" rx="6" fill="#fdecea" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="402" y="210" fill="#c0392b">電源が切れる</text>
+    <rect x="624" y="179" width="172" height="52" rx="6" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="710" y="201">元に戻る</text>
+  </g>
+  <!-- 電源断の印（稲妻） -->
+  <path d="M345,190 L338,206 L345,206 L340,221 L352,201 L345,201 L350,190 z" fill="#c0392b"/>
+  <text x="90" y="209" font-size="11" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">beginTransaction</text>
+  <text x="710" y="221" font-size="12" text-anchor="middle">残高：元のまま　履歴：なし</text>
+  <g stroke="#1f4e8c" stroke-width="1.5" marker-end="url(#arr)">
+    <line x1="150" y1="205" x2="178" y2="205"/>
+    <line x1="300" y1="205" x2="328" y2="205"/>
+  </g>
+  <line x1="450" y1="205" x2="622" y2="205" stroke="#1f4e8c" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <rect x="478" y="188" width="124" height="34" fill="#f4f6fa"/>
+  <text x="540" y="201" font-size="12" text-anchor="middle">次に電源が入ると</text>
+  <text x="540" y="217" font-size="12" text-anchor="middle">JCREが戻す</text>
+
+  <!-- ========== 3. abortを呼んだとき ========== -->
+  <rect x="10" y="264" width="790" height="115" rx="10" fill="#f4f6fa"/>
+  <text x="26" y="290" font-size="15" font-weight="700">3. abortTransactionを呼んだとき</text>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="30" y="306" width="120" height="52" rx="6" fill="#fbf4df" stroke="#c9a02c" stroke-width="2"/>
+    <rect x="180" y="306" width="120" height="52" rx="6" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="240" y="337">残高を減らす</text>
+    <rect x="330" y="306" width="120" height="52" rx="6" fill="#fbf4df" stroke="#c9a02c" stroke-width="2"/>
+    <rect x="624" y="306" width="172" height="52" rx="6" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="710" y="328">元に戻る</text>
+  </g>
+  <g font-size="11" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">
+    <text x="90" y="336">beginTransaction</text>
+    <text x="390" y="336">abortTransaction</text>
+  </g>
+  <text x="710" y="348" font-size="12" text-anchor="middle">残高：元のまま　履歴：なし</text>
+  <g stroke="#1f4e8c" stroke-width="1.5" marker-end="url(#arr)">
+    <line x1="150" y1="332" x2="178" y2="332"/>
+    <line x1="300" y1="332" x2="328" y2="332"/>
+    <line x1="450" y1="332" x2="622" y2="332"/>
+  </g>
+  <rect x="478" y="315" width="124" height="34" fill="#f4f6fa"/>
+  <text x="540" y="337" font-size="12" text-anchor="middle">すぐにJCREが戻す</text>
+</svg>

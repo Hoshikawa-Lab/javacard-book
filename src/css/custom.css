@@ -157,3 +157,10 @@
 [data-theme='dark'] .footer--dark {
   --ifm-footer-background-color: #0d1a30;
 }
+
+/* 本文の外部リンクの後ろに、別サイトへ移ることを示す矢印を付ける */
+.markdown a[target='_blank']::after {
+  content: '↗';
+  margin-left: 0.15em;
+  font-size: 0.85em;
+}

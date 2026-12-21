@@ -59,7 +59,7 @@ Linuxでは、pyscardのビルドにswigと、pcsc-liteの開発用パッケー�
 
 ## サンプルコード
 
-このページでは、次のスクリプトを使います。[GitHubのsamples/apdu-python](https://github.com/Hoshikawa-Lab/javacard-book/tree/main/samples/apdu-python)にも置いてあります。
+このページでは、次のスクリプトを使います。[samples/apdu-python](https://github.com/Hoshikawa-Lab/javacard-book/tree/main/samples/apdu-python)にも置いてあります。
 
 ```python title="select_card_manager.py"
 """GlobalPlatformのカードマネージャーにSELECTを送る。
