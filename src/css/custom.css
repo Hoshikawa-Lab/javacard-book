@@ -132,6 +132,16 @@
   --ifm-alert-border-color: var(--jc-gold-light);
 }
 
+/* 折りたたみ（<details>）は標準で alert--info を使うため、上の指定で金色になる。
+   本文の補足なので、目立たない灰色にする */
+.markdown details.alert--info {
+  --ifm-alert-background-color: var(--ifm-color-emphasis-100);
+  --ifm-alert-background-color-highlight: var(--ifm-color-emphasis-200);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: var(--ifm-color-emphasis-300);
+  --docusaurus-details-decoration-color: var(--ifm-color-emphasis-500);
+}
+
 /* ---------- ナビゲーションとフッター ---------- */
 
 /* ナビゲーションバーの下に接点の金を細く引く */
