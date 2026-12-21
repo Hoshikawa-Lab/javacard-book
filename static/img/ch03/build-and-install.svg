@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 350" font-family="'Noto Sans JP Variable','Noto Sans JP',sans-serif" fill="#13284a">
+  <!-- 配色: 紺 #1f4e8c / 濃紺 #13284a / 金 #c9a02c（サイトのテーマと同じ） -->
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/>
+    </marker>
+    <marker id="arrGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c9a02c"/>
+    </marker>
+  </defs>
+
+  <rect width="810" height="350" fill="#ffffff"/>
+
+  <!-- ========== PC ========== -->
+  <rect x="10" y="10" width="790" height="190" rx="10" fill="#f4f6fa"/>
+  <text x="26" y="36" font-size="16" font-weight="700">PC</text>
+
+  <!-- エクスポートファイル -->
+  <rect x="320" y="28" width="160" height="46" rx="6" fill="#ffffff" stroke="#1f4e8c" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="400" y="47" font-size="13" text-anchor="middle">エクスポートファイル</text>
+  <text x="400" y="65" font-size="12" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">.exp</text>
+  <line x1="400" y1="74" x2="400" y2="122" stroke="#1f4e8c" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+
+  <!-- ソースコード → クラスファイル → CAPファイル → インストールツール -->
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="30" y="100" width="120" height="56" rx="6" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="90" y="124">ソースコード</text>
+    <rect x="210" y="100" width="120" height="56" rx="6" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="270" y="124">クラスファイル</text>
+    <rect x="470" y="100" width="120" height="56" rx="6" fill="#1f4e8c"/>
+    <text x="530" y="124" fill="#ffffff">CAPファイル</text>
+    <rect x="650" y="100" width="140" height="56" rx="6" fill="#ffffff" stroke="#1f4e8c" stroke-width="2"/>
+    <text x="720" y="133">インストールツール</text>
+  </g>
+  <g font-size="12" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">
+    <text x="90" y="144">.java</text>
+    <text x="270" y="144">.class</text>
+    <text x="530" y="144" fill="#ffffff">.cap</text>
+  </g>
+
+  <g stroke="#1f4e8c" stroke-width="2" marker-end="url(#arr)">
+    <line x1="150" y1="128" x2="208" y2="128"/>
+    <line x1="330" y1="128" x2="468" y2="128"/>
+    <line x1="590" y1="128" x2="648" y2="128"/>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <text x="180" y="152" font-family="ui-monospace,Consolas,monospace">javac</text>
+    <text x="400" y="152">コンバーター</text>
+  </g>
+
+  <!-- ========== カード ========== -->
+  <rect x="10" y="230" width="790" height="110" rx="10" fill="#fbf4df"/>
+  <text x="26" y="256" font-size="16" font-weight="700">カード</text>
+
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="650" y="262" width="140" height="56" rx="6" fill="#ffffff" stroke="#c9a02c" stroke-width="2"/>
+    <text x="720" y="295">インストーラー</text>
+    <rect x="470" y="262" width="120" height="56" rx="6" fill="#ffffff" stroke="#c9a02c" stroke-width="2"/>
+    <text x="530" y="295">JCVMが実行</text>
+  </g>
+  <line x1="650" y1="290" x2="592" y2="290" stroke="#1f4e8c" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- ========== PC → カード ========== -->
+  <line x1="720" y1="156" x2="720" y2="258" stroke="#c9a02c" stroke-width="3" marker-end="url(#arrGold)"/>
+  <text x="732" y="219" font-size="14" font-weight="700">APDU</text>
+</svg>
