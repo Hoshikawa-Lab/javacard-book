@@ -8,3 +8,4 @@
 - `echo-applet/` … 第6章: APDUのデータを受け取るエコーアプレット + jCardSim、開発用カードへの送信（`send_echo.py`）
 - `point-card-transaction/` … 第6章: トランザクションを試すポイントカード + jCardSim、開発用カードへの送信（`send_transaction.py`）
 - `point-card-pin/` … 第6章: PINで守るポイントカード + jCardSim、開発用カードへの送信（`send_pin.py`）
+- `point-card-sw/` … 第6章: ステータスワードを確かめるポイントカード + jCardSim、開発用カードへの送信（`send_sw.py`）

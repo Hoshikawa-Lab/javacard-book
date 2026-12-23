@@ -1,5 +1,5 @@
 {
   "label": "6. アプレットでデータを扱う",
   "position": 7,
-  "link": {"type": "generated-index", "description": "APDUのデータを受け取り、カードの中に保存し、PINで守る"}
+  "link": {"type": "generated-index", "description": "APDUのデータを受け取り、カードの中に保存し、PINで守る。エラーのときに返すステータスワードも決める"}
 }
