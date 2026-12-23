@@ -4,4 +4,4 @@
 
 - `apdu-python/` … 第2章: pyscard で APDU を送る
 - `point-card/` … 第3章: アプレットのライフサイクル（ポイントカード + jCardSim）
-- `hello-applet/` … 第4章: Hello World アプレット + jCardSim
+- `hello-applet/` … 第4章: Hello World アプレット + jCardSim、開発用カードへのインストール（`send_hello.py`）

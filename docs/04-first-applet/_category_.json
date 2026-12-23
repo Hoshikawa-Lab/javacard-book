@@ -1,5 +1,5 @@
 {
   "label": "4. はじめてのアプレット",
   "position": 5,
-  "link": {"type": "generated-index", "description": "Hello Worldアプレットを書き、シミュレータで動かす"}
+  "link": {"type": "generated-index", "description": "Hello Worldアプレットを書き、シミュレータと開発用カードで動かす"}
 }
