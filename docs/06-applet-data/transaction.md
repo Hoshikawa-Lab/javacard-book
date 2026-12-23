@@ -148,9 +148,13 @@ javac --release 7 -cp "$env:JC_HOME\lib\api_classic-3.0.4.jar" `
   -applet 0xF0:0x00:0x00:0x00:0x03:0x00 com.example.pointcard.PointCardApplet `
   -out CAP -d target\cap -target 3.0.4 `
   com.example.pointcard 0xF0:0x00:0x00:0x00:0x03 1.0
+
+java -jar gp.jar -r "Generic Smart Card Reader Interface 0" `
+  --key-enc <ENCの鍵> --key-mac <MACの鍵> --key-dek <DEKの鍵> `
+  --bs 128 --install target\cap\com\example\pointcard\javacard\pointcard.cap
 ```
 
-GlobalPlatformProで`target\cap\com\example\pointcard\javacard\pointcard.cap`をインストールしたら、`send_transaction.py`でAPDUを送ります。このスクリプトは、100ポイントを足したあと、トランザクションを使わないときと使うときの順に、途中で失敗する`usePoints`を送ります。
+別のセキュリティドメインで認証するカードでは、第4章と同じように`--connect`も付けます。インストールしたら、`send_transaction.py`でAPDUを送ります。このスクリプトは、100ポイントを足したあと、トランザクションを使わないときと使うときの順に、途中で失敗する`usePoints`を送ります。
 
 ```powershell
 python send_transaction.py 0

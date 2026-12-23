@@ -105,7 +105,23 @@ P1・P2が違うときの定数には、`SW_INCORRECT_P1P2`（`6A 86`）と`SW_W
 
 完全なサンプルコードは、[samples/point-card-sw](https://github.com/Hoshikawa-Lab/javacard-book/tree/main/samples/point-card-sw)に置いてあります。jCardSimで動かすテストも入れてあります。
 
-開発用カードには、[第4章](../04-first-applet/load-to-card.md)と同じ手順で入れます。AIDは、パッケージを`F0 00 00 00 05`、アプレットを`F0 00 00 00 05 00`にしています。インストールしたら、`send_sw.py`でAPDUを送ります。
+開発用カードには、[第4章](../04-first-applet/load-to-card.md)と同じ手順で入れます。AIDは、パッケージを`F0 00 00 00 05`、アプレットを`F0 00 00 00 05 00`にしています。
+
+```powershell
+javac --release 7 -cp "$env:JC_HOME\lib\api_classic-3.0.4.jar" `
+  -d target\jc-classes src\main\java\com\example\pointcard\PointCardApplet.java
+
+& "$env:JC_HOME\bin\converter.bat" -classdir target\jc-classes `
+  -applet 0xF0:0x00:0x00:0x00:0x05:0x00 com.example.pointcard.PointCardApplet `
+  -out CAP -d target\cap -target 3.0.4 `
+  com.example.pointcard 0xF0:0x00:0x00:0x00:0x05 1.0
+
+java -jar gp.jar -r "Generic Smart Card Reader Interface 0" `
+  --key-enc <ENCの鍵> --key-mac <MACの鍵> --key-dek <DEKの鍵> `
+  --bs 128 --install target\cap\com\example\pointcard\javacard\pointcard.cap
+```
+
+別のセキュリティドメインで認証するカードでは、第4章と同じように`--connect`も付けます。インストールしたら、`send_sw.py`でAPDUを送ります。
 
 ```powershell
 python send_sw.py 0

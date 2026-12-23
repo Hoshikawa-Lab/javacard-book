@@ -209,9 +209,13 @@ javac --release 7 -cp "$env:JC_HOME\lib\api_classic-3.0.4.jar" `
   -applet 0xF0:0x00:0x00:0x00:0x04:0x00 com.example.pointcard.PointCardApplet `
   -out CAP -d target\cap -target 3.0.4 `
   com.example.pointcard 0xF0:0x00:0x00:0x00:0x04 1.0
+
+java -jar gp.jar -r "Generic Smart Card Reader Interface 0" `
+  --key-enc <ENCの鍵> --key-mac <MACの鍵> --key-dek <DEKの鍵> `
+  --bs 128 --install target\cap\com\example\pointcard\javacard\pointcard.cap
 ```
 
-GlobalPlatformProで`target\cap\com\example\pointcard\javacard\pointcard.cap`をインストールしたら、`send_pin.py`でAPDUを送ります。
+別のセキュリティドメインで認証するカードでは、第4章と同じように`--connect`も付けます。インストールしたら、`send_pin.py`でAPDUを送ります。
 
 ```powershell
 python send_pin.py 0

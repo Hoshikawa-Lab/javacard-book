@@ -9,3 +9,4 @@
 - `point-card-transaction/` … 第6章: トランザクションを試すポイントカード + jCardSim、開発用カードへの送信（`send_transaction.py`）
 - `point-card-pin/` … 第6章: PINで守るポイントカード + jCardSim、開発用カードへの送信（`send_pin.py`）
 - `point-card-sw/` … 第6章: ステータスワードを確かめるポイントカード + jCardSim、開発用カードへの送信（`send_sw.py`）
+- `random-applet/` … 第7章: 乱数を返すアプレット + jCardSim、開発用カードへの送信（`send_random.py`）

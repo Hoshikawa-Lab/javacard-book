@@ -1,0 +1,5 @@
+{
+  "label": "7. 暗号を使う",
+  "position": 8,
+  "link": {"type": "generated-index", "description": "カードの中で乱数を作り、ハッシュを計算し、暗号化と署名をする"}
+}
