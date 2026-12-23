@@ -7,3 +7,4 @@
 - `hello-applet/` … 第4章: Hello World アプレット + jCardSim、開発用カードへのインストール（`send_hello.py`）
 - `echo-applet/` … 第6章: APDUのデータを受け取るエコーアプレット + jCardSim、開発用カードへの送信（`send_echo.py`）
 - `point-card-transaction/` … 第6章: トランザクションを試すポイントカード + jCardSim、開発用カードへの送信（`send_transaction.py`）
+- `point-card-pin/` … 第6章: PINで守るポイントカード + jCardSim、開発用カードへの送信（`send_pin.py`）
