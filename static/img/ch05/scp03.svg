@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 400" font-family="'Noto Sans JP Variable','Noto Sans JP',sans-serif" fill="#13284a">
+  <!-- 配色: 紺 #1f4e8c / 濃紺 #13284a / 金 #c9a02c（サイトのテーマと同じ） -->
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f4e8c"/>
+    </marker>
+  </defs>
+
+  <rect width="810" height="400" fill="#ffffff"/>
+
+  <!-- 見出し -->
+  <rect x="60" y="14" width="160" height="40" rx="6" fill="#1f4e8c"/>
+  <text x="140" y="40" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">PC</text>
+  <rect x="590" y="14" width="160" height="40" rx="6" fill="#1f4e8c"/>
+  <text x="670" y="40" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">カード</text>
+
+  <!-- 縦線 -->
+  <g stroke="#1f4e8c" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="140" y1="54" x2="140" y2="390"/>
+    <line x1="670" y1="54" x2="670" y2="390"/>
+  </g>
+
+  <!-- 1. INITIALIZE UPDATE -->
+  <rect x="20" y="70" width="240" height="30" rx="6" fill="#f4f6fa"/>
+  <text x="140" y="90" font-size="13" text-anchor="middle">ホストチャレンジ（乱数）を作る</text>
+  <line x1="140" y1="122" x2="667" y2="122" stroke="#1f4e8c" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="405" y="114" font-size="14" font-weight="700" text-anchor="middle">INITIALIZE UPDATE</text>
+  <text x="405" y="140" font-size="12" text-anchor="middle">ホストチャレンジ</text>
+
+  <rect x="530" y="152" width="270" height="72" rx="6" fill="#f4f6fa"/>
+  <g font-size="13" text-anchor="middle">
+    <text x="665" y="172">カードチャレンジ（乱数）を作る</text>
+    <text x="665" y="192">2つの乱数と鍵からセッション鍵を作る</text>
+    <text x="665" y="212">カード暗号文を計算する</text>
+  </g>
+
+  <line x1="670" y1="244" x2="143" y2="244" stroke="#1f4e8c" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="405" y="236" font-size="14" font-weight="700" text-anchor="middle">応答</text>
+  <text x="405" y="262" font-size="12" text-anchor="middle">カードチャレンジ、カード暗号文</text>
+
+  <rect x="10" y="274" width="270" height="52" rx="6" fill="#fbf4df" stroke="#c9a02c" stroke-width="2"/>
+  <g font-size="13" text-anchor="middle">
+    <text x="145" y="295">カード暗号文を確かめる（カードを認証）</text>
+    <text x="145" y="315">ホスト暗号文を計算する</text>
+  </g>
+
+  <!-- 2. EXTERNAL AUTHENTICATE -->
+  <line x1="140" y1="350" x2="667" y2="350" stroke="#1f4e8c" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="405" y="342" font-size="14" font-weight="700" text-anchor="middle">EXTERNAL AUTHENTICATE</text>
+  <text x="405" y="368" font-size="12" text-anchor="middle">ホスト暗号文、MAC</text>
+
+  <rect x="530" y="356" width="270" height="34" rx="6" fill="#fbf4df" stroke="#c9a02c" stroke-width="2"/>
+  <text x="665" y="378" font-size="13" text-anchor="middle">ホスト暗号文を確かめる（PCを認証）</text>
+</svg>
