@@ -12,3 +12,4 @@
 - `random-applet/` … 第7章: 乱数を返すアプレット + jCardSim、開発用カードへの送信（`send_random.py`）
 - `hash-applet/` … 第7章: ハッシュを返すアプレット + jCardSim、開発用カードへの送信（`send_hash.py`）
 - `aes-applet/` … 第7章: AESで暗号化と復号をするアプレット + jCardSim、開発用カードへの送信（`send_aes.py`）
+- `signature-applet/` … 第7章: ECDSAで署名するアプレット、開発用カードへの送信と署名の確認（`send_sign.py`）
