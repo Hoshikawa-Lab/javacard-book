@@ -4,5 +4,4 @@
     <rect x="0" y="0" width="19" height="16" rx="3" fill="#e6c35c" stroke="#a8861f" stroke-width="1"/>
     <path d="M9.5 0v16M0 5.3h19M0 10.7h19" stroke="#a8861f" stroke-width="1" fill="none"/>
   </g>
-  <path d="M41 24l-5 7 5 7M49 24l5 7-5 7" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 </svg>
