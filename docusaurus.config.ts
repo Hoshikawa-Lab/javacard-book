@@ -109,7 +109,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `本文 © ${new Date().getFullYear()} Lejora All Rights Reserved. / サンプルコードは MIT License. Built with Docusaurus.`,
+      copyright: `本文 © ${new Date().getFullYear()} shF All Rights Reserved. / サンプルコードは MIT License. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,

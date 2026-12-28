@@ -47,5 +47,5 @@ ICカードは、暗証番号を決まった回数続けて間違えると、そ
 
 ## ライセンス
 
-- 本文・図: © Lejora All Rights Reserved. 引用は著作権法の範囲でお願いします。
+- 本文・図: © shF All Rights Reserved. 引用は著作権法の範囲でお願いします。
 - サンプルコード（`samples/` 以下およびコードブロック）: MIT License
