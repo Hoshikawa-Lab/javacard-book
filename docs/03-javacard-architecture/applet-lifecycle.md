@@ -149,7 +149,7 @@ public void process(APDU apdu) {
 
 - `selectingApplet()`は、届いたAPDUがこのアプレットを選んだSELECTのときに`true`を返します。ポイントカードは、SELECTには何も返さずに終わるため、`90 00`だけが返されます。
 - `apdu.getBuffer()`で、届いたAPDUが入った配列を受け取ります。`ISO7816.OFFSET_INS`は、配列の中でINSがある位置です。
-- INSが`30`のときは、配列の先頭2バイトに残高を書き、`setOutgoingAndSend`で応答データとして返します。
+- INSが`30`のときは、配列の先頭2バイトに残高を書き、`setOutgoingAndSend`で応答データとして返します。`>> 8`や`(byte)`の意味は、[前のページ](./jcvm-and-jcre.md#byteとshortの計算)で説明しています。
 - 対応していないINSが届いたときは、`ISO7816.SW_INS_NOT_SUPPORTED`（`6D 00`）を指定して`ISOException`を投げます。
 
 ポイントを使う`usePoints`では、残高が足りないときに`ISOException`を投げます。

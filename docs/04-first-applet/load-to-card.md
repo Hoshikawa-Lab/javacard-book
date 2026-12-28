@@ -51,7 +51,7 @@ sidebar_position: 2
 
 カードには、Javaの`.class`ファイルをそのまま入れられません。**CAPファイル**という、カードに入れるための形式に変えてから入れます。CAPファイルは、Java Card Development Kit Toolsに入っている**Converter**で作ります。
 
-[samples/hello-applet](https://github.com/Hoshikawa-Lab/javacard-book/tree/main/samples/hello-applet)のフォルダで、次のコマンドを実行します。`JC_HOME`には、Java Card Development Kit Toolsを置いたフォルダを指定します。
+[samples/hello-applet](https://github.com/Hoshikawa-Lab/javacard-book/tree/main/samples/hello-applet)のディレクトリで、次のコマンドを実行します。`JC_HOME`には、Java Card Development Kit Toolsを置いたディレクトリを指定します。
 
 ```powershell
 $env:JC_HOME = "C:\java_card_tools"
@@ -235,6 +235,8 @@ F000000001 deleted.
 - カードには、ConverterでCAPファイルに変えてから入れる。
 - GlobalPlatformProは、カードの鍵で認証してから、CAPファイルをカードに送る。
 - T=0のカードでは、Leが応答データの長さと合っていないと`6C XX`が返ってくる。
+
+ここまでで、アプレットを書いてカードで動かすまでの流れをひととおり体験しました。以降の章では、カードを管理する仕組みや、PIN、トランザクション、暗号といったJava Cardの機能を1つずつ説明します。すべてを理解しながら進まなくても、「そういうものもあるんだ」と眺めるくらいでかまいません。
 
 ## 参考資料
 

@@ -17,7 +17,7 @@ npm start
 
 | パス | 内容 |
 |---|---|
-| `docs/` | 本文（章ごとのフォルダ） |
+| `docs/` | 本文（章ごとのディレクトリ） |
 | `samples/` | 本文から参照するサンプルコード |
 | `static/img/` | 図 |
 | `.github/workflows/deploy.yml` | main への push で GitHub Pages に公開 |

@@ -80,6 +80,43 @@ Java Cardでは、カードの小さなCPUとメモリで動かすために、Ja
 
 そのため、計算には主に`byte`と`short`を、配列の添字には`short`を使います。
 
+### `byte`と`short`の計算
+
+`int`を使わずに`byte`と`short`で計算するため、アプレットのコードには、普通のJavaではあまり見ない書き方が出てきます。よく出てくるのは次の3つです。
+
+#### `(short)`や`(byte)`を付ける
+
+Javaでは、`byte`や`short`どうしを計算しても、結果は`int`になります。`0`のような数も`int`として扱われます。そのため、`short`の変数に入れたり、`short`を受け取るメソッドに渡したりするときは、`(short)`を付けて型を変えます。
+
+```java
+short next = (short) (offset + 1);        // 計算した結果をshortに戻す
+apdu.setOutgoingAndSend((short) 0, (short) 2);  // 0と2をshortとして渡す
+```
+
+`balance += points`のような書き方では、自動で元の型に戻されるため、`(short)`は要りません。
+
+#### `& 0xFF`で0〜255の数にする
+
+`byte`は、-128から127までの数を表す型です。カードに届いた`C8`は200のつもりでも、`byte`のまま計算に使うと-56になります。`& 0xFF`を付けると、0から255までの数として読めます。
+
+```java
+byte b = (byte) 0xC8;
+short wrong = b;                  // -56
+short right = (short) (b & 0xFF); // 200
+```
+
+#### `>> 8`で2バイトに分ける
+
+APDUのデータは1バイトずつ並べるため、2バイトの`short`は、上の1バイトと下の1バイトに分けて書きます。`>> 8`は、値を8ビット（1バイト）分だけ右にずらして、上の1バイトを取り出す書き方です。
+
+```java
+short balance = 300;              // 16進数では01 2C
+buf[0] = (byte) (balance >> 8);   // 上の1バイト：01
+buf[1] = (byte) balance;          // 下の1バイト：2C
+```
+
+Java Card APIの`Util.setShort(buf, (short) 0, balance)`でも、同じように書き込めます。
+
 ### 使えないクラス
 
 `java.lang`などのJavaの標準クラスは、ほとんど使えません。`Object`と`Throwable`（例外の親クラス）は使えますが、メソッドの多くは省かれています。

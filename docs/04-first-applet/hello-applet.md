@@ -192,7 +192,7 @@ public class HelloAppletTest {
 
 ## 動かす
 
-ターミナルでプロジェクトのフォルダに移動し、`mvn test`を実行します。
+ターミナルでプロジェクトのディレクトリに移動し、`mvn test`を実行します。
 
 ```powershell
 cd samples/hello-applet
