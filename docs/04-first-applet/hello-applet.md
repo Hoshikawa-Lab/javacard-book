@@ -13,7 +13,7 @@ sidebar_position: 1
 
 :::
 
-このページでは、INSが`01`のAPDUを受け取ると「Hello, World!」を返すアプレットを書きます。書いたアプレットは、実カードではなく、PCの上のシミュレータで動かします。
+このページでは、INSが`01`のAPDUを受け取ると「Hello, World!」を返すアプレットを書きます。書いたアプレットは、カードではなく、PCの上のシミュレータで動かします。
 
 ## 用意するもの
 
@@ -217,7 +217,7 @@ JDK 21以降では、「ソース値8は廃止されていて」という警告�
 
 ## まとめ
 
-- jCardSimを使うと、実カードがなくても、PCの上でアプレットを動かせる。
+- jCardSimを使うと、カードがなくても、PCの上でアプレットを動かせる。
 - jCardSimには、Java CardのAPIも入っているため、Mavenの設定に1行足すだけでアプレットを書き始められる。
 - テストから`installApplet`でインストールし、`selectAppletWithResult`で選び、`transmitCommand`でAPDUを送る。
 
