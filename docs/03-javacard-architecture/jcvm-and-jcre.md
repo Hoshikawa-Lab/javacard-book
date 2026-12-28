@@ -62,7 +62,7 @@ CAPファイルの中身はJARファイルです。`javacard`という名前の�
 
 ### パッケージとアプレットの名前
 
-普通のJavaでは、パッケージやクラスを`com.example.hello`のような文字列の名前で区別します。Java Cardでは文字列（`String`）を使えないため、パッケージやアプレットを、[第1章](../01-smartcard-world/cards-around-you.md#1枚のチップに複数のアプリケーション)で紹介したAID（`A0 00 00 01 51 00 00 00`のようなバイト列）で区別します。
+普通のJavaでは、パッケージやクラスを`com.example.hello`のような文字列の名前で区別します。Java Cardでは文字列（`String`）を使えないため、パッケージやアプレットを、[第1章](../01-smartcard-world/cards-around-you.md#カードの中のアプリケーション)で紹介したAID（`A0 00 00 01 51 00 00 00`のようなバイト列）で区別します。
 
 ## 普通のJavaとの違い
 
